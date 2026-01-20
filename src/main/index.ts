@@ -1,8 +1,11 @@
 import { app, BrowserWindow, shell, ipcMain } from 'electron'
 import { join } from 'path'
 import { electronApp, optimizer, is } from '@electron-toolkit/utils'
-import { autoUpdater } from 'electron-updater'
-import log from 'electron-log'
+import electronUpdater from 'electron-updater'
+import electronLog from 'electron-log'
+
+const { autoUpdater } = electronUpdater
+const log = electronLog.default || electronLog
 
 // Configure auto-updater logging
 autoUpdater.logger = log

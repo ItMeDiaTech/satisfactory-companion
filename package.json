@@ -1,6 +1,6 @@
 {
   "name": "satisfactory-companion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "A desktop companion application for the factory-building game Satisfactory",
   "main": "./out/main/index.js",
