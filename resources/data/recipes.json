@@ -1,0 +1,461 @@
+[
+  {
+    "id": "iron-ingot",
+    "name": "Iron Ingot",
+    "ingredients": [{ "itemId": "iron-ore", "amount": 1 }],
+    "products": [{ "itemId": "iron-ingot", "amount": 1 }],
+    "duration": 2,
+    "producedIn": ["smelter"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "copper-ingot",
+    "name": "Copper Ingot",
+    "ingredients": [{ "itemId": "copper-ore", "amount": 1 }],
+    "products": [{ "itemId": "copper-ingot", "amount": 1 }],
+    "duration": 2,
+    "producedIn": ["smelter"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "iron-plate",
+    "name": "Iron Plate",
+    "ingredients": [{ "itemId": "iron-ingot", "amount": 3 }],
+    "products": [{ "itemId": "iron-plate", "amount": 2 }],
+    "duration": 6,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "iron-rod",
+    "name": "Iron Rod",
+    "ingredients": [{ "itemId": "iron-ingot", "amount": 1 }],
+    "products": [{ "itemId": "iron-rod", "amount": 1 }],
+    "duration": 4,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "screw",
+    "name": "Screw",
+    "ingredients": [{ "itemId": "iron-rod", "amount": 1 }],
+    "products": [{ "itemId": "screw", "amount": 4 }],
+    "duration": 6,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "cast-screw",
+    "name": "Cast Screw",
+    "ingredients": [{ "itemId": "iron-ingot", "amount": 5 }],
+    "products": [{ "itemId": "screw", "amount": 20 }],
+    "duration": 24,
+    "producedIn": ["constructor"],
+    "isAlternate": true,
+    "unlockTier": 0
+  },
+  {
+    "id": "reinforced-iron-plate",
+    "name": "Reinforced Iron Plate",
+    "ingredients": [
+      { "itemId": "iron-plate", "amount": 6 },
+      { "itemId": "screw", "amount": 12 }
+    ],
+    "products": [{ "itemId": "reinforced-iron-plate", "amount": 1 }],
+    "duration": 12,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "stitched-iron-plate",
+    "name": "Stitched Iron Plate",
+    "ingredients": [
+      { "itemId": "iron-plate", "amount": 10 },
+      { "itemId": "wire", "amount": 20 }
+    ],
+    "products": [{ "itemId": "reinforced-iron-plate", "amount": 3 }],
+    "duration": 32,
+    "producedIn": ["assembler"],
+    "isAlternate": true,
+    "unlockTier": 0
+  },
+  {
+    "id": "wire",
+    "name": "Wire",
+    "ingredients": [{ "itemId": "copper-ingot", "amount": 1 }],
+    "products": [{ "itemId": "wire", "amount": 2 }],
+    "duration": 4,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "iron-wire",
+    "name": "Iron Wire",
+    "ingredients": [{ "itemId": "iron-ingot", "amount": 5 }],
+    "products": [{ "itemId": "wire", "amount": 9 }],
+    "duration": 24,
+    "producedIn": ["constructor"],
+    "isAlternate": true,
+    "unlockTier": 0
+  },
+  {
+    "id": "cable",
+    "name": "Cable",
+    "ingredients": [{ "itemId": "wire", "amount": 2 }],
+    "products": [{ "itemId": "cable", "amount": 1 }],
+    "duration": 2,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "concrete",
+    "name": "Concrete",
+    "ingredients": [{ "itemId": "limestone", "amount": 3 }],
+    "products": [{ "itemId": "concrete", "amount": 1 }],
+    "duration": 4,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 0
+  },
+  {
+    "id": "wet-concrete",
+    "name": "Wet Concrete",
+    "ingredients": [
+      { "itemId": "limestone", "amount": 6 },
+      { "itemId": "water", "amount": 5 }
+    ],
+    "products": [{ "itemId": "concrete", "amount": 4 }],
+    "duration": 3,
+    "producedIn": ["refinery"],
+    "isAlternate": true,
+    "unlockTier": 3
+  },
+  {
+    "id": "steel-ingot",
+    "name": "Steel Ingot",
+    "ingredients": [
+      { "itemId": "iron-ore", "amount": 3 },
+      { "itemId": "coal", "amount": 3 }
+    ],
+    "products": [{ "itemId": "steel-ingot", "amount": 3 }],
+    "duration": 4,
+    "producedIn": ["foundry"],
+    "isAlternate": false,
+    "unlockTier": 3
+  },
+  {
+    "id": "solid-steel-ingot",
+    "name": "Solid Steel Ingot",
+    "ingredients": [
+      { "itemId": "iron-ingot", "amount": 2 },
+      { "itemId": "coal", "amount": 2 }
+    ],
+    "products": [{ "itemId": "steel-ingot", "amount": 3 }],
+    "duration": 3,
+    "producedIn": ["foundry"],
+    "isAlternate": true,
+    "unlockTier": 3
+  },
+  {
+    "id": "steel-beam",
+    "name": "Steel Beam",
+    "ingredients": [{ "itemId": "steel-ingot", "amount": 4 }],
+    "products": [{ "itemId": "steel-beam", "amount": 1 }],
+    "duration": 4,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 3
+  },
+  {
+    "id": "steel-pipe",
+    "name": "Steel Pipe",
+    "ingredients": [{ "itemId": "steel-ingot", "amount": 3 }],
+    "products": [{ "itemId": "steel-pipe", "amount": 2 }],
+    "duration": 6,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 3
+  },
+  {
+    "id": "modular-frame",
+    "name": "Modular Frame",
+    "ingredients": [
+      { "itemId": "reinforced-iron-plate", "amount": 3 },
+      { "itemId": "iron-rod", "amount": 12 }
+    ],
+    "products": [{ "itemId": "modular-frame", "amount": 2 }],
+    "duration": 60,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 2
+  },
+  {
+    "id": "rotor",
+    "name": "Rotor",
+    "ingredients": [
+      { "itemId": "iron-rod", "amount": 5 },
+      { "itemId": "screw", "amount": 25 }
+    ],
+    "products": [{ "itemId": "rotor", "amount": 1 }],
+    "duration": 15,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 2
+  },
+  {
+    "id": "copper-sheet",
+    "name": "Copper Sheet",
+    "ingredients": [{ "itemId": "copper-ingot", "amount": 2 }],
+    "products": [{ "itemId": "copper-sheet", "amount": 1 }],
+    "duration": 6,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 2
+  },
+  {
+    "id": "caterium-ingot",
+    "name": "Caterium Ingot",
+    "ingredients": [{ "itemId": "caterium-ore", "amount": 3 }],
+    "products": [{ "itemId": "caterium-ingot", "amount": 1 }],
+    "duration": 4,
+    "producedIn": ["smelter"],
+    "isAlternate": false,
+    "unlockTier": 2
+  },
+  {
+    "id": "quickwire",
+    "name": "Quickwire",
+    "ingredients": [{ "itemId": "caterium-ingot", "amount": 1 }],
+    "products": [{ "itemId": "quickwire", "amount": 5 }],
+    "duration": 5,
+    "producedIn": ["constructor"],
+    "isAlternate": false,
+    "unlockTier": 2
+  },
+  {
+    "id": "stator",
+    "name": "Stator",
+    "ingredients": [
+      { "itemId": "steel-pipe", "amount": 3 },
+      { "itemId": "wire", "amount": 8 }
+    ],
+    "products": [{ "itemId": "stator", "amount": 1 }],
+    "duration": 12,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 4
+  },
+  {
+    "id": "motor",
+    "name": "Motor",
+    "ingredients": [
+      { "itemId": "rotor", "amount": 2 },
+      { "itemId": "stator", "amount": 2 }
+    ],
+    "products": [{ "itemId": "motor", "amount": 1 }],
+    "duration": 12,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 4
+  },
+  {
+    "id": "encased-industrial-beam",
+    "name": "Encased Industrial Beam",
+    "ingredients": [
+      { "itemId": "steel-beam", "amount": 3 },
+      { "itemId": "concrete", "amount": 6 }
+    ],
+    "products": [{ "itemId": "encased-industrial-beam", "amount": 1 }],
+    "duration": 10,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 4
+  },
+  {
+    "id": "heavy-modular-frame",
+    "name": "Heavy Modular Frame",
+    "ingredients": [
+      { "itemId": "modular-frame", "amount": 5 },
+      { "itemId": "steel-pipe", "amount": 15 },
+      { "itemId": "encased-industrial-beam", "amount": 5 },
+      { "itemId": "screw", "amount": 100 }
+    ],
+    "products": [{ "itemId": "heavy-modular-frame", "amount": 1 }],
+    "duration": 30,
+    "producedIn": ["manufacturer"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "plastic",
+    "name": "Plastic",
+    "ingredients": [{ "itemId": "crude-oil", "amount": 3 }],
+    "products": [
+      { "itemId": "plastic", "amount": 2 },
+      { "itemId": "heavy-oil-residue", "amount": 1 }
+    ],
+    "duration": 6,
+    "producedIn": ["refinery"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "rubber",
+    "name": "Rubber",
+    "ingredients": [{ "itemId": "crude-oil", "amount": 3 }],
+    "products": [
+      { "itemId": "rubber", "amount": 2 },
+      { "itemId": "heavy-oil-residue", "amount": 2 }
+    ],
+    "duration": 6,
+    "producedIn": ["refinery"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "circuit-board",
+    "name": "Circuit Board",
+    "ingredients": [
+      { "itemId": "copper-sheet", "amount": 2 },
+      { "itemId": "plastic", "amount": 4 }
+    ],
+    "products": [{ "itemId": "circuit-board", "amount": 1 }],
+    "duration": 8,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "ai-limiter",
+    "name": "AI Limiter",
+    "ingredients": [
+      { "itemId": "copper-sheet", "amount": 5 },
+      { "itemId": "quickwire", "amount": 20 }
+    ],
+    "products": [{ "itemId": "ai-limiter", "amount": 1 }],
+    "duration": 12,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "high-speed-connector",
+    "name": "High-Speed Connector",
+    "ingredients": [
+      { "itemId": "quickwire", "amount": 56 },
+      { "itemId": "cable", "amount": 10 },
+      { "itemId": "circuit-board", "amount": 1 }
+    ],
+    "products": [{ "itemId": "high-speed-connector", "amount": 1 }],
+    "duration": 16,
+    "producedIn": ["manufacturer"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "computer",
+    "name": "Computer",
+    "ingredients": [
+      { "itemId": "circuit-board", "amount": 10 },
+      { "itemId": "cable", "amount": 9 },
+      { "itemId": "plastic", "amount": 18 },
+      { "itemId": "screw", "amount": 52 }
+    ],
+    "products": [{ "itemId": "computer", "amount": 1 }],
+    "duration": 24,
+    "producedIn": ["manufacturer"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "supercomputer",
+    "name": "Supercomputer",
+    "ingredients": [
+      { "itemId": "computer", "amount": 2 },
+      { "itemId": "ai-limiter", "amount": 2 },
+      { "itemId": "high-speed-connector", "amount": 3 },
+      { "itemId": "plastic", "amount": 28 }
+    ],
+    "products": [{ "itemId": "supercomputer", "amount": 1 }],
+    "duration": 32,
+    "producedIn": ["manufacturer"],
+    "isAlternate": false,
+    "unlockTier": 7
+  },
+  {
+    "id": "smart-plating",
+    "name": "Smart Plating",
+    "ingredients": [
+      { "itemId": "reinforced-iron-plate", "amount": 1 },
+      { "itemId": "rotor", "amount": 1 }
+    ],
+    "products": [{ "itemId": "smart-plating", "amount": 1 }],
+    "duration": 30,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 2
+  },
+  {
+    "id": "versatile-framework",
+    "name": "Versatile Framework",
+    "ingredients": [
+      { "itemId": "modular-frame", "amount": 1 },
+      { "itemId": "steel-beam", "amount": 12 }
+    ],
+    "products": [{ "itemId": "versatile-framework", "amount": 2 }],
+    "duration": 24,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 3
+  },
+  {
+    "id": "automated-wiring",
+    "name": "Automated Wiring",
+    "ingredients": [
+      { "itemId": "stator", "amount": 1 },
+      { "itemId": "cable", "amount": 20 }
+    ],
+    "products": [{ "itemId": "automated-wiring", "amount": 1 }],
+    "duration": 24,
+    "producedIn": ["assembler"],
+    "isAlternate": false,
+    "unlockTier": 4
+  },
+  {
+    "id": "modular-engine",
+    "name": "Modular Engine",
+    "ingredients": [
+      { "itemId": "motor", "amount": 2 },
+      { "itemId": "rubber", "amount": 15 },
+      { "itemId": "smart-plating", "amount": 2 }
+    ],
+    "products": [{ "itemId": "modular-engine", "amount": 1 }],
+    "duration": 60,
+    "producedIn": ["manufacturer"],
+    "isAlternate": false,
+    "unlockTier": 5
+  },
+  {
+    "id": "adaptive-control-unit",
+    "name": "Adaptive Control Unit",
+    "ingredients": [
+      { "itemId": "automated-wiring", "amount": 15 },
+      { "itemId": "circuit-board", "amount": 10 },
+      { "itemId": "heavy-modular-frame", "amount": 2 },
+      { "itemId": "computer", "amount": 2 }
+    ],
+    "products": [{ "itemId": "adaptive-control-unit", "amount": 2 }],
+    "duration": 120,
+    "producedIn": ["manufacturer"],
+    "isAlternate": false,
+    "unlockTier": 7
+  }
+]

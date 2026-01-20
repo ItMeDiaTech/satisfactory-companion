@@ -1,0 +1,262 @@
+[
+  {
+    "id": "smelter",
+    "name": "Smelter",
+    "description": "Smelts ore into ingots. The most basic ore processing building.",
+    "category": "production",
+    "powerConsumption": 4,
+    "somersloopSlots": 1,
+    "inputs": [{ "type": "solid", "count": 1 }],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 6, "length": 9, "height": 9 },
+    "unlockTier": 0
+  },
+  {
+    "id": "constructor",
+    "name": "Constructor",
+    "description": "Crafts one part into another part. A versatile single-input machine.",
+    "category": "production",
+    "powerConsumption": 4,
+    "somersloopSlots": 1,
+    "inputs": [{ "type": "solid", "count": 1 }],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 8, "length": 10, "height": 8 },
+    "unlockTier": 0
+  },
+  {
+    "id": "assembler",
+    "name": "Assembler",
+    "description": "Combines two parts into another part. Essential for complex components.",
+    "category": "production",
+    "powerConsumption": 15,
+    "somersloopSlots": 2,
+    "inputs": [{ "type": "solid", "count": 2 }],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 10, "length": 15, "height": 10 },
+    "unlockTier": 2
+  },
+  {
+    "id": "foundry",
+    "name": "Foundry",
+    "description": "Smelts two ore types into alloy ingots. Used for steel production.",
+    "category": "production",
+    "powerConsumption": 16,
+    "somersloopSlots": 2,
+    "inputs": [{ "type": "solid", "count": 2 }],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 10, "length": 9, "height": 9 },
+    "unlockTier": 3
+  },
+  {
+    "id": "manufacturer",
+    "name": "Manufacturer",
+    "description": "Combines up to four parts into complex components.",
+    "category": "production",
+    "powerConsumption": 55,
+    "somersloopSlots": 4,
+    "inputs": [{ "type": "solid", "count": 4 }],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 18, "length": 20, "height": 12 },
+    "unlockTier": 5
+  },
+  {
+    "id": "refinery",
+    "name": "Refinery",
+    "description": "Refines fluids and can process fluid/solid combinations.",
+    "category": "production",
+    "powerConsumption": 30,
+    "somersloopSlots": 2,
+    "inputs": [
+      { "type": "fluid", "count": 1 },
+      { "type": "solid", "count": 1 }
+    ],
+    "outputs": [
+      { "type": "fluid", "count": 1 },
+      { "type": "solid", "count": 1 }
+    ],
+    "dimensions": { "width": 10, "length": 20, "height": 31 },
+    "unlockTier": 5
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "description": "Combines multiple fluids and solids for advanced recipes.",
+    "category": "production",
+    "powerConsumption": 75,
+    "somersloopSlots": 4,
+    "inputs": [
+      { "type": "fluid", "count": 2 },
+      { "type": "solid", "count": 2 }
+    ],
+    "outputs": [
+      { "type": "fluid", "count": 1 },
+      { "type": "solid", "count": 1 }
+    ],
+    "dimensions": { "width": 18, "length": 16, "height": 15 },
+    "unlockTier": 7
+  },
+  {
+    "id": "particle-accelerator",
+    "name": "Particle Accelerator",
+    "description": "Uses massive amounts of power to create advanced materials.",
+    "category": "production",
+    "powerConsumption": 500,
+    "powerConsumptionRange": [250, 1500],
+    "somersloopSlots": 4,
+    "inputs": [
+      { "type": "fluid", "count": 1 },
+      { "type": "solid", "count": 2 }
+    ],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 24, "length": 38, "height": 32 },
+    "unlockTier": 8
+  },
+  {
+    "id": "converter",
+    "name": "Converter",
+    "description": "Converts materials using quantum technology.",
+    "category": "production",
+    "powerConsumption": 30,
+    "somersloopSlots": 2,
+    "inputs": [
+      { "type": "fluid", "count": 1 },
+      { "type": "solid", "count": 2 }
+    ],
+    "outputs": [
+      { "type": "fluid", "count": 1 },
+      { "type": "solid", "count": 1 }
+    ],
+    "dimensions": { "width": 16, "length": 16, "height": 20 },
+    "unlockTier": 8
+  },
+  {
+    "id": "quantum-encoder",
+    "name": "Quantum Encoder",
+    "description": "Encodes quantum data using advanced alien technology.",
+    "category": "production",
+    "powerConsumption": 500,
+    "powerConsumptionRange": [0, 2000],
+    "somersloopSlots": 4,
+    "inputs": [
+      { "type": "fluid", "count": 1 },
+      { "type": "solid", "count": 4 }
+    ],
+    "outputs": [{ "type": "solid", "count": 2 }],
+    "dimensions": { "width": 30, "length": 40, "height": 35 },
+    "unlockTier": 9
+  },
+  {
+    "id": "miner-mk1",
+    "name": "Miner Mk.1",
+    "description": "Extracts solid resources from resource nodes.",
+    "category": "extraction",
+    "powerConsumption": 5,
+    "somersloopSlots": 0,
+    "inputs": [],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 6, "length": 14, "height": 18 },
+    "unlockTier": 0
+  },
+  {
+    "id": "miner-mk2",
+    "name": "Miner Mk.2",
+    "description": "Extracts solid resources at double the speed of Mk.1.",
+    "category": "extraction",
+    "powerConsumption": 15,
+    "somersloopSlots": 0,
+    "inputs": [],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 6, "length": 14, "height": 18 },
+    "unlockTier": 4
+  },
+  {
+    "id": "miner-mk3",
+    "name": "Miner Mk.3",
+    "description": "Extracts solid resources at quadruple the speed of Mk.1.",
+    "category": "extraction",
+    "powerConsumption": 45,
+    "somersloopSlots": 0,
+    "inputs": [],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 6, "length": 14, "height": 18 },
+    "unlockTier": 8
+  },
+  {
+    "id": "oil-extractor",
+    "name": "Oil Extractor",
+    "description": "Extracts Crude Oil from oil nodes.",
+    "category": "extraction",
+    "powerConsumption": 40,
+    "somersloopSlots": 0,
+    "inputs": [],
+    "outputs": [{ "type": "fluid", "count": 1 }],
+    "dimensions": { "width": 12, "length": 20, "height": 25 },
+    "unlockTier": 5
+  },
+  {
+    "id": "water-extractor",
+    "name": "Water Extractor",
+    "description": "Extracts water from bodies of water.",
+    "category": "extraction",
+    "powerConsumption": 20,
+    "somersloopSlots": 0,
+    "inputs": [],
+    "outputs": [{ "type": "fluid", "count": 1 }],
+    "dimensions": { "width": 20, "length": 20, "height": 26 },
+    "unlockTier": 3
+  },
+  {
+    "id": "biomass-burner",
+    "name": "Biomass Burner",
+    "description": "Burns organic materials to generate power. Requires manual refueling.",
+    "category": "power-generation",
+    "powerConsumption": -30,
+    "somersloopSlots": 0,
+    "inputs": [{ "type": "solid", "count": 1 }],
+    "outputs": [],
+    "dimensions": { "width": 8, "length": 8, "height": 7 },
+    "unlockTier": 0
+  },
+  {
+    "id": "coal-generator",
+    "name": "Coal Generator",
+    "description": "Burns coal with water to generate power.",
+    "category": "power-generation",
+    "powerConsumption": -75,
+    "somersloopSlots": 0,
+    "inputs": [
+      { "type": "solid", "count": 1 },
+      { "type": "fluid", "count": 1 }
+    ],
+    "outputs": [],
+    "dimensions": { "width": 10, "length": 26, "height": 36 },
+    "unlockTier": 3
+  },
+  {
+    "id": "fuel-generator",
+    "name": "Fuel Generator",
+    "description": "Burns liquid fuel to generate power.",
+    "category": "power-generation",
+    "powerConsumption": -250,
+    "somersloopSlots": 0,
+    "inputs": [{ "type": "fluid", "count": 1 }],
+    "outputs": [],
+    "dimensions": { "width": 20, "length": 20, "height": 27 },
+    "unlockTier": 5
+  },
+  {
+    "id": "nuclear-power-plant",
+    "name": "Nuclear Power Plant",
+    "description": "Burns nuclear fuel rods to generate massive amounts of power.",
+    "category": "power-generation",
+    "powerConsumption": -2500,
+    "somersloopSlots": 0,
+    "inputs": [
+      { "type": "solid", "count": 1 },
+      { "type": "fluid", "count": 1 }
+    ],
+    "outputs": [{ "type": "solid", "count": 1 }],
+    "dimensions": { "width": 38, "length": 43, "height": 49 },
+    "unlockTier": 8
+  }
+]

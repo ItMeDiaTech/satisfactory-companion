@@ -1,0 +1,33 @@
+appId: com.satisfactory.companion
+productName: Satisfactory Companion
+copyright: Copyright © 2025
+
+directories:
+  buildResources: resources
+  output: dist
+
+files:
+  - out/**/*
+  - resources/data/**/*
+  - package.json
+
+extraMetadata:
+  main: ./out/main/index.js
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: resources/icon.ico
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+
+publish:
+  provider: github
+  owner: ItMeDiaTech
+  repo: satisfactory-companion
+  releaseType: release

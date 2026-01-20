@@ -1,0 +1,517 @@
+[
+  {
+    "id": "iron-ore",
+    "name": "Iron Ore",
+    "description": "Used for crafting. Basic extractor mineral.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 1,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "copper-ore",
+    "name": "Copper Ore",
+    "description": "Used for crafting. Basic extractor mineral.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 3,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "limestone",
+    "name": "Limestone",
+    "description": "Used for crafting. Basic extractor mineral.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 2,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "coal",
+    "name": "Coal",
+    "description": "Used for crafting and as fuel.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 3,
+    "isFluid": false,
+    "energyValue": 300,
+    "tier": 3
+  },
+  {
+    "id": "caterium-ore",
+    "name": "Caterium Ore",
+    "description": "Caterium Ore. Can be smelted into Caterium Ingots.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 7,
+    "isFluid": false,
+    "tier": 2
+  },
+  {
+    "id": "raw-quartz",
+    "name": "Raw Quartz",
+    "description": "Raw Quartz. Used for crafting.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 15,
+    "isFluid": false,
+    "tier": 3
+  },
+  {
+    "id": "sulfur",
+    "name": "Sulfur",
+    "description": "Sulfur. Used for crafting explosives and other items.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 11,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "bauxite",
+    "name": "Bauxite",
+    "description": "Bauxite. Theite that Baux built.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 8,
+    "isFluid": false,
+    "tier": 7
+  },
+  {
+    "id": "uranium",
+    "name": "Uranium",
+    "description": "Uranium. Highly radioactive.",
+    "category": "ore",
+    "stackSize": 100,
+    "sinkPoints": 35,
+    "isFluid": false,
+    "radioactive": true,
+    "tier": 8
+  },
+  {
+    "id": "iron-ingot",
+    "name": "Iron Ingot",
+    "description": "Used for crafting. Smelted from Iron Ore.",
+    "category": "ingot",
+    "stackSize": 100,
+    "sinkPoints": 1,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "copper-ingot",
+    "name": "Copper Ingot",
+    "description": "Used for crafting. Smelted from Copper Ore.",
+    "category": "ingot",
+    "stackSize": 100,
+    "sinkPoints": 6,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "steel-ingot",
+    "name": "Steel Ingot",
+    "description": "Steel Ingot. An alloy of iron and carbon.",
+    "category": "ingot",
+    "stackSize": 100,
+    "sinkPoints": 8,
+    "isFluid": false,
+    "tier": 3
+  },
+  {
+    "id": "caterium-ingot",
+    "name": "Caterium Ingot",
+    "description": "Caterium Ingot. Highly conductive metal.",
+    "category": "ingot",
+    "stackSize": 100,
+    "sinkPoints": 42,
+    "isFluid": false,
+    "tier": 2
+  },
+  {
+    "id": "aluminum-ingot",
+    "name": "Aluminum Ingot",
+    "description": "Aluminum Ingot. A lightweight metal.",
+    "category": "ingot",
+    "stackSize": 100,
+    "sinkPoints": 131,
+    "isFluid": false,
+    "tier": 7
+  },
+  {
+    "id": "iron-plate",
+    "name": "Iron Plate",
+    "description": "Used for crafting. One of the most basic parts.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 6,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "iron-rod",
+    "name": "Iron Rod",
+    "description": "Used for crafting. One of the most basic parts.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 4,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "screw",
+    "name": "Screw",
+    "description": "Used for crafting. One of the most basic parts.",
+    "category": "component",
+    "stackSize": 500,
+    "sinkPoints": 2,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "reinforced-iron-plate",
+    "name": "Reinforced Iron Plate",
+    "description": "A sturdy building component.",
+    "category": "component",
+    "stackSize": 100,
+    "sinkPoints": 120,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "copper-sheet",
+    "name": "Copper Sheet",
+    "description": "Used for crafting.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 24,
+    "isFluid": false,
+    "tier": 2
+  },
+  {
+    "id": "wire",
+    "name": "Wire",
+    "description": "Used for crafting. Basic component.",
+    "category": "component",
+    "stackSize": 500,
+    "sinkPoints": 6,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "cable",
+    "name": "Cable",
+    "description": "Used for crafting. Connects components.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 24,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "concrete",
+    "name": "Concrete",
+    "description": "Used for crafting and foundations.",
+    "category": "component",
+    "stackSize": 100,
+    "sinkPoints": 12,
+    "isFluid": false,
+    "tier": 0
+  },
+  {
+    "id": "steel-beam",
+    "name": "Steel Beam",
+    "description": "Steel Beam. A strong structural component.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 64,
+    "isFluid": false,
+    "tier": 3
+  },
+  {
+    "id": "steel-pipe",
+    "name": "Steel Pipe",
+    "description": "Steel Pipe. Versatile component.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 24,
+    "isFluid": false,
+    "tier": 3
+  },
+  {
+    "id": "modular-frame",
+    "name": "Modular Frame",
+    "description": "Modular Frame. Structural base for many machines.",
+    "category": "component",
+    "stackSize": 50,
+    "sinkPoints": 408,
+    "isFluid": false,
+    "tier": 2
+  },
+  {
+    "id": "heavy-modular-frame",
+    "name": "Heavy Modular Frame",
+    "description": "Heavy Modular Frame. Heavy-duty structural component.",
+    "category": "component",
+    "stackSize": 50,
+    "sinkPoints": 11520,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "rotor",
+    "name": "Rotor",
+    "description": "Rotor. A rotating component.",
+    "category": "component",
+    "stackSize": 100,
+    "sinkPoints": 140,
+    "isFluid": false,
+    "tier": 2
+  },
+  {
+    "id": "stator",
+    "name": "Stator",
+    "description": "Stator. An electromagnetic component.",
+    "category": "component",
+    "stackSize": 100,
+    "sinkPoints": 240,
+    "isFluid": false,
+    "tier": 4
+  },
+  {
+    "id": "motor",
+    "name": "Motor",
+    "description": "Motor. Converts electricity to rotational energy.",
+    "category": "component",
+    "stackSize": 50,
+    "sinkPoints": 1520,
+    "isFluid": false,
+    "tier": 4
+  },
+  {
+    "id": "encased-industrial-beam",
+    "name": "Encased Industrial Beam",
+    "description": "Encased Industrial Beam. A reinforced structural component.",
+    "category": "component",
+    "stackSize": 100,
+    "sinkPoints": 632,
+    "isFluid": false,
+    "tier": 4
+  },
+  {
+    "id": "quickwire",
+    "name": "Quickwire",
+    "description": "Quickwire. Highly conductive wire made from Caterium.",
+    "category": "component",
+    "stackSize": 500,
+    "sinkPoints": 17,
+    "isFluid": false,
+    "tier": 2
+  },
+  {
+    "id": "ai-limiter",
+    "name": "AI Limiter",
+    "description": "AI Limiter. Limits AI capabilities... for safety.",
+    "category": "component",
+    "stackSize": 100,
+    "sinkPoints": 920,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "circuit-board",
+    "name": "Circuit Board",
+    "description": "Circuit Board. Foundation for electronic components.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 696,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "high-speed-connector",
+    "name": "High-Speed Connector",
+    "description": "High-Speed Connector. Fast data transfer component.",
+    "category": "component",
+    "stackSize": 100,
+    "sinkPoints": 3776,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "computer",
+    "name": "Computer",
+    "description": "Computer. A complex computing device.",
+    "category": "component",
+    "stackSize": 50,
+    "sinkPoints": 17260,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "supercomputer",
+    "name": "Supercomputer",
+    "description": "Supercomputer. An incredibly powerful computer.",
+    "category": "component",
+    "stackSize": 50,
+    "sinkPoints": 99576,
+    "isFluid": false,
+    "tier": 7
+  },
+  {
+    "id": "plastic",
+    "name": "Plastic",
+    "description": "Plastic. A versatile synthetic material.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 75,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "rubber",
+    "name": "Rubber",
+    "description": "Rubber. Flexible synthetic material.",
+    "category": "component",
+    "stackSize": 200,
+    "sinkPoints": 60,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "description": "Water. Essential for many processes.",
+    "category": "fluid",
+    "stackSize": 0,
+    "sinkPoints": 0,
+    "isFluid": true,
+    "tier": 3
+  },
+  {
+    "id": "crude-oil",
+    "name": "Crude Oil",
+    "description": "Crude Oil. Can be refined into useful products.",
+    "category": "fluid",
+    "stackSize": 0,
+    "sinkPoints": 0,
+    "isFluid": true,
+    "tier": 5
+  },
+  {
+    "id": "heavy-oil-residue",
+    "name": "Heavy Oil Residue",
+    "description": "Heavy Oil Residue. Byproduct of oil refining.",
+    "category": "fluid",
+    "stackSize": 0,
+    "sinkPoints": 0,
+    "isFluid": true,
+    "tier": 5
+  },
+  {
+    "id": "fuel",
+    "name": "Fuel",
+    "description": "Fuel. High-energy liquid fuel.",
+    "category": "fluid",
+    "stackSize": 0,
+    "sinkPoints": 0,
+    "isFluid": true,
+    "energyValue": 750,
+    "tier": 5
+  },
+  {
+    "id": "turbofuel",
+    "name": "Turbofuel",
+    "description": "Turbofuel. Advanced high-performance fuel.",
+    "category": "fluid",
+    "stackSize": 0,
+    "sinkPoints": 0,
+    "isFluid": true,
+    "energyValue": 2000,
+    "tier": 5
+  },
+  {
+    "id": "smart-plating",
+    "name": "Smart Plating",
+    "description": "Smart Plating. Project Assembly Part.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 520,
+    "isFluid": false,
+    "tier": 2
+  },
+  {
+    "id": "versatile-framework",
+    "name": "Versatile Framework",
+    "description": "Versatile Framework. Project Assembly Part.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 1176,
+    "isFluid": false,
+    "tier": 3
+  },
+  {
+    "id": "automated-wiring",
+    "name": "Automated Wiring",
+    "description": "Automated Wiring. Project Assembly Part.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 1440,
+    "isFluid": false,
+    "tier": 4
+  },
+  {
+    "id": "modular-engine",
+    "name": "Modular Engine",
+    "description": "Modular Engine. Project Assembly Part.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 9960,
+    "isFluid": false,
+    "tier": 5
+  },
+  {
+    "id": "adaptive-control-unit",
+    "name": "Adaptive Control Unit",
+    "description": "Adaptive Control Unit. Project Assembly Part.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 86120,
+    "isFluid": false,
+    "tier": 7
+  },
+  {
+    "id": "assembly-director-system",
+    "name": "Assembly Director System",
+    "description": "Assembly Director System. Project Assembly Part.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 543632,
+    "isFluid": false,
+    "tier": 8
+  },
+  {
+    "id": "thermal-propulsion-rocket",
+    "name": "Thermal Propulsion Rocket",
+    "description": "Thermal Propulsion Rocket. Project Assembly Part.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 732956,
+    "isFluid": false,
+    "tier": 8
+  },
+  {
+    "id": "nuclear-pasta",
+    "name": "Nuclear Pasta",
+    "description": "Nuclear Pasta. The densest known material.",
+    "category": "project-part",
+    "stackSize": 50,
+    "sinkPoints": 543424,
+    "isFluid": false,
+    "radioactive": true,
+    "tier": 8
+  }
+]
